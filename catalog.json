@@ -269,3 +269,6 @@ Usa el código con precaución.
 ]
 }
 
+<FollowUp>
+Haz clic en el botón **Copiar** en la esquina superior derecha del cuadro de código, pégalo en tu `catalog.json` en GitHub y dale a **Commit changes**. Si te sale algún otro detalle en la app, dime qué ocurre y lo revisamos.
+</FollowUp>
