@@ -206,8 +206,7 @@
       "description": "La legendaria animación de los estudios Fleischer donde Superman detiene a un ejército de robots gigantes.",
       "streams": {
         "480p": "https://googleapis.com",
-Usa el código con precaución.
-"720p": "googleapis.com"
+        "720p": "googleapis.com"
 },
 "subtitles": [],
 "audio_tracks": [
@@ -268,6 +267,3 @@ Usa el código con precaución.
 ]
 }
 
-<FollowUp>
-Haz clic en el botón **Copiar** en la esquina superior derecha del cuadro de código, pégalo en tu `catalog.json` en GitHub y dale a **Commit changes**. Si te sale algún otro detalle en la app, dime qué ocurre y lo revisamos.
-</FollowUp>
