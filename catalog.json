@@ -14,23 +14,12 @@
       "poster": "https://wikimedia.org",
       "description": "In a dystopian future, a group of warriors and scientists gather at the Oude Kerk in Amsterdam to stage a crucial event from the past.",
       "streams": {
-        "480p": "https://mux.dev",
-        "720p": "https://mux.dev",
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
         "1080p": "https://mux.dev",
         "4k_60fps": "https://mux.dev"
       },
-      "subtitles": [
-        {
-          "lang": "en",
-          "label": "English",
-          "url": "https://githubusercontent.com"
-        },
-        {
-          "lang": "es",
-          "label": "Español",
-          "url": "https://githubusercontent.com"
-        }
-      ],
+      "subtitles": [],
       "audio_tracks": [
         "English",
         "Español",
@@ -44,18 +33,12 @@
       "poster": "https://wikimedia.org",
       "description": "On a desolate island, a suicidal sheep named Franck meets his fate in a quirky salesman who offers him the gift of a lifetime.",
       "streams": {
-        "480p": "https://mux.dev",
-        "720p": "https://mux.dev",
-        "1080p": "https://mux.dev",
-        "4k_60fps": "https://mux.dev"
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com",
+        "4k_60fps": "https://googleapis.com"
       },
-      "subtitles": [
-        {
-          "lang": "en",
-          "label": "English",
-          "url": "https://githubusercontent.com"
-        }
-      ],
+      "subtitles": [],
       "audio_tracks": [
         "English",
         "Français"
@@ -73,18 +56,7 @@
         "1080p": "https://googleapis.com",
         "4k_60fps": "https://googleapis.com"
       },
-      "subtitles": [
-        {
-          "lang": "ja",
-          "label": "日本語 (Japanese)",
-          "url": "https://githubusercontent.com"
-        },
-        {
-          "lang": "es",
-          "label": "Español",
-          "url": "https://githubusercontent.com"
-        }
-      ],
+      "subtitles": [],
       "audio_tracks": [
         "日本語 (Original)",
         "English",
@@ -115,27 +87,11 @@
       "poster": "https://wikimedia.org",
       "description": "Interpolated and mastered in true 60 frames per second. A shepherd girl and her dog face ancient spirits to continue the cycle of life.",
       "streams": {
-        "720p": "https://mux.dev",
-        "1080p": "https://mux.dev",
-        "4k_60fps": "https://mux.dev"
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com",
+        "4k_60fps": "https://googleapis.com"
       },
-      "subtitles": [
-        {
-          "lang": "en",
-          "label": "English",
-          "url": "https://githubusercontent.com"
-        },
-        {
-          "lang": "ru",
-          "label": "Русский",
-          "url": "https://githubusercontent.com"
-        },
-        {
-          "lang": "zh",
-          "label": "中文",
-          "url": "https://githubusercontent.com"
-        }
-      ],
+      "subtitles": [],
       "audio_tracks": [
         "English",
         "Español",
