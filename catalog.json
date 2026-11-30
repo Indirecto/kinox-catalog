@@ -1,0 +1,146 @@
+{
+  "app_config": {
+    "version": "1.0.0",
+    "premium_paywall_enabled": false,
+    "admin_user": "admin_kinox",
+    "admin_pass_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "support_webhook_url": "https://discord.com"
+  },
+  "items": [
+    {
+      "id": "mov_001",
+      "title": "Tears of Steel (Sci-Fi)",
+      "category": "MOVIES",
+      "poster": "https://wikimedia.org",
+      "description": "In a dystopian future, a group of warriors and scientists gather at the Oude Kerk in Amsterdam to stage a crucial event from the past.",
+      "streams": {
+        "480p": "https://mux.dev",
+        "720p": "https://mux.dev",
+        "1080p": "https://mux.dev",
+        "4k_60fps": "https://mux.dev"
+      },
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "url": "https://githubusercontent.com"
+        },
+        {
+          "lang": "es",
+          "label": "Español",
+          "url": "https://githubusercontent.com"
+        }
+      ],
+      "audio_tracks": [
+        "English",
+        "Español",
+        "Português"
+      ]
+    },
+    {
+      "id": "ser_001",
+      "title": "Cosmos Laundromat - Ep. 1",
+      "category": "SERIES",
+      "poster": "https://wikimedia.org",
+      "description": "On a desolate island, a suicidal sheep named Franck meets his fate in a quirky salesman who offers him the gift of a lifetime.",
+      "streams": {
+        "480p": "https://mux.dev",
+        "720p": "https://mux.dev",
+        "1080p": "https://mux.dev",
+        "4k_60fps": "https://mux.dev"
+      },
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "url": "https://githubusercontent.com"
+        }
+      ],
+      "audio_tracks": [
+        "English",
+        "Français"
+      ]
+    },
+    {
+      "id": "ani_001",
+      "title": "Sintel: The Dragon Quest",
+      "category": "ANIME",
+      "poster": "https://wikimedia.org",
+      "description": "A lonely young woman travels across harsh lands searching for a baby dragon she once befriended.",
+      "streams": {
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com",
+        "4k_60fps": "https://googleapis.com"
+      },
+      "subtitles": [
+        {
+          "lang": "ja",
+          "label": "日本語 (Japanese)",
+          "url": "https://githubusercontent.com"
+        },
+        {
+          "lang": "es",
+          "label": "Español",
+          "url": "https://githubusercontent.com"
+        }
+      ],
+      "audio_tracks": [
+        "日本語 (Original)",
+        "English",
+        "Español"
+      ]
+    },
+    {
+      "id": "ret_001",
+      "title": "Big Buck Bunny (Classic Remaster)",
+      "category": "RETRO",
+      "poster": "https://wikimedia.org",
+      "description": "A giant, gentle rabbit deals with three mischievous rodents in this classic animated comedy.",
+      "streams": {
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "English",
+        "Español"
+      ]
+    },
+    {
+      "id": "fps_001",
+      "title": "Spring: 60 FPS Ultra Edition",
+      "category": "REAL_60FPS",
+      "poster": "https://wikimedia.org",
+      "description": "Interpolated and mastered in true 60 frames per second. A shepherd girl and her dog face ancient spirits to continue the cycle of life.",
+      "streams": {
+        "720p": "https://mux.dev",
+        "1080p": "https://mux.dev",
+        "4k_60fps": "https://mux.dev"
+      },
+      "subtitles": [
+        {
+          "lang": "en",
+          "label": "English",
+          "url": "https://githubusercontent.com"
+        },
+        {
+          "lang": "ru",
+          "label": "Русский",
+          "url": "https://githubusercontent.com"
+        },
+        {
+          "lang": "zh",
+          "label": "中文",
+          "url": "https://githubusercontent.com"
+        }
+      ],
+      "audio_tracks": [
+        "English",
+        "Español",
+        "日本語"
+      ]
+    }
+  ]
+}
