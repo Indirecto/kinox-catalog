@@ -12,7 +12,7 @@
       "title": "Tears of Steel (Sci-Fi)",
       "category": "MOVIES",
       "poster": "https://wikimedia.org",
-      "description": "In a dystopian future, a group of warriors and scientists gather at the Oude Kerk in Amsterdam to stage a crucial event from the past.",
+      "description": "En un futuro distópico, un grupo de guerreros y científicos se reúne en Ámsterdam para recrear un evento crucial del pasado.",
       "streams": {
         "480p": "https://googleapis.com",
         "720p": "https://googleapis.com",
@@ -27,11 +27,45 @@
       ]
     },
     {
+      "id": "mov_002",
+      "title": "Night of the Living Dead (Remaster)",
+      "category": "MOVIES",
+      "poster": "https://wikimedia.org",
+      "description": "Un grupo de desconocidos queda atrapado en una granja rural mientras los muertos regresan a la vida.",
+      "streams": {
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "English",
+        "Español"
+      ]
+    },
+    {
+      "id": "mov_003",
+      "title": "Charge: Cyberpunk Action",
+      "category": "MOVIES",
+      "poster": "https://wikimedia.org",
+      "description": "En una ciudad impulsada por energía oscura, un hombre mayor arriesga todo para infiltrarse en una planta industrial.",
+      "streams": {
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com",
+        "4k_60fps": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "English",
+        "Español"
+      ]
+    },
+    {
       "id": "ser_001",
       "title": "Cosmos Laundromat - Ep. 1",
       "category": "SERIES",
       "poster": "https://wikimedia.org",
-      "description": "On a desolate island, a suicidal sheep named Franck meets his fate in a quirky salesman who offers him the gift of a lifetime.",
+      "description": "En una isla desolada, una oveja llamada Franck conoce a un misterioso vendedor que le ofrece el viaje de su vida.",
       "streams": {
         "480p": "https://googleapis.com",
         "720p": "https://googleapis.com",
@@ -41,7 +75,42 @@
       "subtitles": [],
       "audio_tracks": [
         "English",
-        "Français"
+        "Français",
+        "Español"
+      ]
+    },
+    {
+      "id": "ser_002",
+      "title": "Agent 327: Operation Barbershop - Ep. 1",
+      "category": "SERIES",
+      "poster": "https://wikimedia.org",
+      "description": "El agente secreto Hendrik IJzerbroot descubre una pista peligrosa oculta en una barbería de Ámsterdam.",
+      "streams": {
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "English",
+        "Español"
+      ]
+    },
+    {
+      "id": "ser_003",
+      "title": "Caminandes: Llamigos - Ep. 1",
+      "category": "SERIES",
+      "poster": "https://wikimedia.org",
+      "description": "Koro, una llama patagónica, intenta cruzar una cerca imposible para alcanzar las bayas más dulces.",
+      "streams": {
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "Español",
+        "English"
       ]
     },
     {
@@ -49,7 +118,7 @@
       "title": "Sintel: The Dragon Quest",
       "category": "ANIME",
       "poster": "https://wikimedia.org",
-      "description": "A lonely young woman travels across harsh lands searching for a baby dragon she once befriended.",
+      "description": "Una joven guerrera viaja por tierras inhóspitas buscando al pequeño dragón que rescató tiempo atrás.",
       "streams": {
         "480p": "https://googleapis.com",
         "720p": "https://googleapis.com",
@@ -64,11 +133,44 @@
       ]
     },
     {
+      "id": "ani_002",
+      "title": "Wing It! - Sky Racers",
+      "category": "ANIME",
+      "poster": "https://wikimedia.org",
+      "description": "Un gato inventor y su fiel compañero perro construyen un cohete casero para conquistar los cielos.",
+      "streams": {
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "日本語",
+        "Español"
+      ]
+    },
+    {
+      "id": "ani_003",
+      "title": "Hero: Ink & Sword",
+      "category": "ANIME",
+      "poster": "https://wikimedia.org",
+      "description": "Dos críticos de arte debaten apasionadamente en una galería mientras las obras cobran vida.",
+      "streams": {
+        "720p": "https://googleapis.com",
+        "1080p": "https://googleapis.com"
+      },
+      "subtitles": [],
+      "audio_tracks": [
+        "日本語",
+        "English",
+        "Español"
+      ]
+    },
+    {
       "id": "ret_001",
       "title": "Big Buck Bunny (Classic Remaster)",
       "category": "RETRO",
       "poster": "https://wikimedia.org",
-      "description": "A giant, gentle rabbit deals with three mischievous rodents in this classic animated comedy.",
+      "description": "Un conejo gigante y pacífico decide darle una lección a tres roedores traviesos del bosque.",
       "streams": {
         "480p": "https://googleapis.com",
         "720p": "https://googleapis.com",
@@ -81,22 +183,91 @@
       ]
     },
     {
-      "id": "fps_001",
-      "title": "Spring: 60 FPS Ultra Edition",
-      "category": "REAL_60FPS",
+      "id": "ret_002",
+      "title": "Popeye the Sailor Meets Sindbad (1936)",
+      "category": "RETRO",
       "poster": "https://wikimedia.org",
-      "description": "Interpolated and mastered in true 60 frames per second. A shepherd girl and her dog face ancient spirits to continue the cycle of life.",
+      "description": "El clásico episodio a todo color donde Popeye se enfrenta al temible gigante Sindbad en su isla.",
       "streams": {
-        "720p": "https://googleapis.com",
-        "1080p": "https://googleapis.com",
-        "4k_60fps": "https://googleapis.com"
+        "480p": "https://googleapis.com",
+        "720p": "https://googleapis.com"
       },
       "subtitles": [],
       "audio_tracks": [
         "English",
-        "Español",
-        "日本語"
+        "Español Latino"
       ]
-    }
-  ]
+    },
+    {
+      "id": "ret_003",
+      "title": "Superman: The Mechanical Monsters (1941)",
+      "category": "RETRO",
+      "poster": "https://wikimedia.org",
+      "description": "La legendaria animación de los estudios Fleischer donde Superman detiene a un ejército de robots gigantes.",
+      "streams": {
+        "480p": "https://googleapis.com",
+Usa el código con precaución.
+"720p": "googleapis.com"
+},
+"subtitles": [],
+"audio_tracks": [
+"English",
+"Español"
+]
+},
+{
+"id": "fps_001",
+"title": "Spring: 60 FPS Ultra Edition",
+"category": "REAL_60FPS",
+"poster": "wikimedia.orgBlender_Open_Movie-poster.jpg/800px-Spring-_Blender_Open_Movie-poster.jpg",
+"description": "Masterizado a 60 cuadros por segundo reales. Una pastora y su perro enfrentan espíritus ancestrales en las montañas.",
+"streams": {
+"720p": "googleapis.com",
+"1080p": "googleapis.com",
+"4k_60fps": "googleapis.com"
+},
+"subtitles": [],
+"audio_tracks": [
+"English",
+"Español",
+"日本語"
+]
+},
+{
+"id": "fps_002",
+"title": "Tears of Steel - 60 FPS Master",
+"category": "REAL_60FPS",
+"poster": "wikimedia.org",
+"description": "Versión fluida a 60 FPS con efectos visuales de ciencia ficción en alta definición.",
+"streams": {
+"1080p": "googleapis.com",
+"4k_60fps": "googleapis.com"
+},
+"subtitles": [],
+"audio_tracks": [
+"English",
+"Español"
+]
+},
+{
+"id": "fps_003",
+"title": "Big Buck Bunny - 60 FPS Remaster",
+"category": "REAL_60FPS",
+"poster": "wikimedia.org",
+"description": "Animación clásica interpolada y renderizada a 60 FPS reales para televisores y pantallas de alta tasa de refresco.",
+"streams": {
+"1080p": "googleapis.com",
+"4k_60fps": "googleapis.com"
+},
+"subtitles": [],
+"audio_tracks": [
+"English",
+"Español"
+]
 }
+]
+}
+
+<FollowUp>
+Haz clic en el botón **Copiar** en la esquina superior derecha del cuadro de código, pégalo en tu `catalog.json` en GitHub y dale a **Commit changes**. Si te sale algún otro detalle en la app, dime qué ocurre y lo revisamos.
+</FollowUp>
